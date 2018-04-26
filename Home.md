@@ -6,7 +6,7 @@
 
 2. Anaconda Prompt
 
-pip install selenium
+`$ pip install selenium`
 
 ## ref
 
