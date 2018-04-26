@@ -16,6 +16,10 @@
 
 ## ref
 
+### selenium
+
+http://www.seleniumqref.com/api/webdriver_abc_python.html
+
 ### sample code
 
 https://github.com/oreilly-japan/automatestuff-ja
