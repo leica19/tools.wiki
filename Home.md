@@ -1,12 +1,18 @@
-## seleniumの導入
+# seleniumの導入
 
-### win10での話
+## win10での話
 
 1. jupyter notebookをインストール
 
 2. Anaconda Prompt
 
 `$ pip install selenium`
+
+## ドライバーのインストール
+
+### firefoxの場合
+
+
 
 ## ref
 
