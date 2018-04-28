@@ -18,6 +18,8 @@
 
 ### selenium
 
+https://kurozumi.github.io/selenium-python/installation.html
+
 http://www.seleniumqref.com/api/webdriver_abc_python.html
 
 ### sample code
