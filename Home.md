@@ -12,7 +12,11 @@
 
 ### firefoxの場合
 
+https://github.com/mozilla/geckodriver/releases
 
+### chromeの場合
+
+https://sites.google.com/a/chromium.org/chromedriver/downloads
 
 # ref
 
